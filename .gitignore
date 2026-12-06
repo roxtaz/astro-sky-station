@@ -1,0 +1,17 @@
+# macOS / iCloud
+.DS_Store
+*.icloud
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.lck
+# PlatformIO / ESP-IDF
+.pio/
+build/
+sdkconfig.old
+platformio.secrets.ini
+# Editors
+.vscode/
+*.swp
